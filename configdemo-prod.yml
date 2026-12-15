@@ -1,5 +1,5 @@
 build:
   id: 3333333
   version: 30000.2.3
-  name: "Prod-GIT-Production-Build"
+  name: "Updated Prod-GIT-Production-Build"
   type: "GIT Production Build"
